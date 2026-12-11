@@ -62,7 +62,11 @@ One line each: trap → why → fix. Add every new one found in a review (with p
 - **«la ciudad que destruyó una explosión»** → subject and object can swap; write «la ciudad arrasada por una explosión». (elrincondellibro 2026-11)
 - **«a esperar que aparezca»** → after «esperar» meaning "wait", write «a esperar a que aparezca». (elrincondellibro 2026-11)
 - **«rescatar» and «rescate» in one sentence** → echo; change one word. (elrincondellibro 2026-11)
+- **«ver la ley y su fallo»** → «su» attaches to the law, which has no fallo (the ruling does); write «la ley y el fallo». (comparavoto 2026-12)
 - **«que» after «X, antepasado de Y»** → attaches to Y; restate the subject: «En el siglo XVII, Hadoque dejó…». (elrincondellibro 2026-11)
+- **«le pinta en los ojos una tristeza»** (a portrait) → reads as painting on the sitter's real eyes; write «pone en los ojos del retrato una tristeza». (elrincondellibro 2026-11)
+- **«se la lleva» right after «su corte»** → «la» attaches to the court; name the person: «se lleva a Isobel con él». (elrincondellibro 2026-11)
+- **«una bilogía de X, que PW leyó…»** → «que» attaches to the author; end the sentence and restart: «; PW lo leyó…». (elrincondellibro 2026-11)
 - **«todos los poderes de un superhéroe, bigote incluido»** → the moustache reads as a power; move it: «un oficinista con bigote». (elrincondellibro 2026-11)
 - **«el abandono de las cuidadoras»** → who abandons whom? Write «la dejadez de las cuidadoras». (elrincondellibro 2026-11)
 - **«un tren que le lleva»** → leísmo with a thing as subject; write «que lo lleva». (elrincondellibro 2026-11)
@@ -82,6 +86,9 @@ One line each: trap → why → fix. Add every new one found in a review (with p
 - **«un pueblo de Córdoba» meaning Argentina** → a Spanish reader thinks Andalusia; write «un pueblo argentino» or «de Córdoba (Argentina)». (elrincondellibro 2026-11)
 - **«Los autores» for the perpetrators on a book page** → reads as the book's authors; write «los asesinos». (elrincondellibro 2026-11)
 - **«Los Extraditables, el grupo…, secuestraron»** → plural verb after a singular apposition; write «el grupo de Los Extraditables… secuestró». (elrincondellibro 2026-11)
+- **«la clase» for social class** → reads as a lesson or a classroom; write «la clase social». (elrincondellibro 2026-11)
+- **«Kirkus destacó cómo trata…»** → «trata» can take Kirkus as subject; write «destacó que la novela aborda…». (elrincondellibro 2026-11)
+- **«ganó con ella» after a sentence about a grandmother** → «ella» points at the person; write «Con este libro, X ganó…». (elrincondellibro 2026-11)
 - **«sus tierras» before the owners are named** → name the owners first. (elrincondellibro 2026-11)
 - **«X recibió con enojo sus planes» with two men present** → whose plans? Make the planner the subject. (elrincondellibro 2026-11)
 - **«profesor judío» for a convert persecuted as a Jew** → false; say «perseguido como judío». (elrincondellibro 2026-11)
@@ -306,6 +313,12 @@ One line each: trap → why → fix. Add every new one found in a review (with p
 - **Label with a dangling participle** («Borrar las citas pasados (días)») → agreement breaks when a number is moved into parentheses; name the quantity: «Conservar las citas (días tras la fecha)». (multiverse agenda 2026-11)
 - **«Activada/Desactivada» as a setting's value** → one shared string agrees with one gender: «Zoom lento: Desactivada». Use «Sí/No», or one string per setting. (remembart 2026-11)
 - **«sigue consumiendo» with no object** → reads as drug use and the subject is unclear: «…no apaga la tele, que sigue consumiendo electricidad». (remembart 2026-11)
+- **«en vivo» / «fuego real en vivo» for a simulated fire** → reads as a live broadcast of a real fireplace (what video apps sell); use «fuego vivo». (glowhousetv 2026-12)
+- **«Pro desde 4 €/mes»** when the yearly plan is cheaper per month → «desde» states a false minimum; write «por 4 €/mes» (multiverse app 2026-12).
+- **Three chained imperatives** («créalo, publícalo y descárgalo») → AI triad tell in meta descriptions too; one subject + one verb pair: «Con Opus escribes… y lo publicas…» (multiverse app 2026-12).
+- **«reserva debida» / «reserva perdida»** → calques of owed / missed booking; «perdida» reads as lost. Write «reserva por pagar», «reserva del {fecha} sin acudir». (multiverse H2 2026-12)
+- **«Por tu cuenta»** as an option label → also means "at your own expense"; name the thing: «Tu negocio». (multiverse H2 2026-12)
+
 
 ## Italian (it-IT)
 
@@ -325,12 +338,18 @@ One line each: trap → why → fix. Add every new one found in a review (with p
 - **«in %s» with a place name** → Italian needs the articulated preposition (nelle Radici, nella Marea, nel giardino); «in il giardino» is ungrammatical. Use «Qualcosa si muove: %s» or one string per place. (echoes 2026-11)
 - **«uno» for a genderless being** → it is masculine; use «una presenza». (echoes 2026-11)
 - **«un giorno lontano»** → means "a distant day", not "a day away"; use «un giorno d'assenza». (echoes 2026-11)
+- **One shared «(facoltativo)» suffix after many labels** → it must agree with each noun (Email/Descrizione need «facoltativa»); a shared suffix takes the invariant «(opzionale)». (multiverse-platform 2026-12)
 - **«l'eco» is feminine** in the singular: «Eco dorata», not «Eco dorato». (echoes 2026-11)
 - **«Attiva/Disattiva» as a setting's value** → reads as the imperative on a button ("Turn off!"), so the row looks like the action, not the state. Use «Sì/No» or «Attivo/Disattivato». (remembart 2026-11)
 - **«targa»** → first meaning is a number plate; the small plate on a frame is «targhetta». (remembart 2026-11)
 - **Hours without the articled preposition** («Da 23:00», «Fino a 07:00») → «Dalle 23:00», «Fino alle 07:00». (remembart 2026-11)
 - **Mixed-gender subjects take the masculine plural** → «la cornice, il passe-partout e la targhetta restano fermi», not «ferme». (remembart 2026-11)
 - **A lone adjective as an option** («Attenuata» next to «Schermo nero») → agree with the noun the screen implies: «Attenuato». (remembart 2026-11)
+- **«la posizione» alone for photo GPS data** → reads as "the position" (of what?); say «i dati di posizione della foto». (remembart 2026-12)
+- **«JavaScript nostro» / «software nostro»** → possessive after a bare tech noun reads translated; write «non carica script nostri». (digital-multiverse 2026-12)
+- **«elezioni politiche» next to «elezioni generali»** on the same page → pick one term for Spain's general elections; the site uses «elezioni generali spagnole». (digital-multiverse 2026-12)
+- **«prenotazione persa / dovuta»** → reads as lost / calque; write «prenotazione mancata», «da pagare». (multiverse H2 2026-12)
+
 
 ## English
 
@@ -341,6 +360,12 @@ One line each: trap → why → fix. Add every new one found in a review (with p
 - **"the screen hangs"** → in tech English "hangs" = freezes, same trap as «se cuelga». Use "looks like a painting on the wall". (remembart 2026-11)
 - **"wifi" in help, "Wi-Fi" in the app** → pick the app's spelling. (remembart 2026-11)
 
+- **«Light (OK)» on a TV button** → reads as the noun/adjective light (lamp, not heavy); give the verb its object: «Light the fire (OK)». (glowhousetv 2026-12)
+- **«Turn off in: Off»** (setting label + value) → the value repeats the label as nonsense; name the setting as a noun: «Sleep timer: Off». (glowhousetv 2026-12)
+- **"real live fire" / "REAL SOUND" for generated fire and audio** → in this category "real fire" means filmed footage; say "live fire that never repeats", "LIVE SOUND". (glowhousetv 2026-12)
+- **"the booking is owed"** → a booking isn't owed, money is; write "you still pay for the booking". (multiverse H2 2026-12)
+
+
 ## Every language
 
 - **Where does it appear?** «la dirección que aparece en un ordenador» put the address on the computer, not the TV. In instructions, name the device for each verb: who shows, who types. (remembart 2026-11)
@@ -349,3 +374,78 @@ One line each: trap → why → fix. Add every new one found in a review (with p
 - **An option named None/Ninguno/Nessuno as the subject of a sentence** → «Ninguno lo quita» reads "nobody removes it". Write «Con Ninguno no hay paspartú» / "Choose None for no mat". (remembart 2026-11)
 - **Help names a place differently from the UI label** → the option says «Ocultar del cuadro», the help «deja de salir en el marco» (the moulding). Reuse the label's noun. (remembart 2026-11)
 - **UI strings pasted into JavaScript between single quotes** (HTML built in Kotlin or Python) → an Italian or French apostrophe («l'») breaks the script. Escape them or keep those strings apostrophe-free, and note it in the review. (remembart 2026-11)
+
+### elrincondellibro, G.104
+- «lo vio / la definió» right after a nearer noun of the same gender («…Art Spiegelman. Publishers Weekly lo vio…»): name the book.
+- «En 2002 ganó…» right after a character: start with «La novela ganó…».
+- Subject switch after «La casa… tiene…; También hacen…»: name the new subject.
+- «Del agua de una ciudad sacan…» reads as the town's water supply: «En una ciudad sueca sacan del agua…».
+- «los ambientes negros» reads as shady circles: «la comunidad negra».
+- «una horda de monos que lo destrozan»: keep number agreement with the collective noun.
+- **A label built from another locale's word** («Panel menu» from es «Menú del panel») → the app calls that place «Dashboard» in en/it; derive each locale's label from its own glossary string (navigation.dashboard), not from the Spanish. (multiverse 2026-11)
+
+### elrincondellibro, G.105
+- Pronoun right after a two-person scene («los para y le dispara»): name the victim.
+- «Lo dibuja» after a list of real people: «los dibujos son de X».
+- Singular collective then plural verb («la comunidad queda aislada… no están solos»): keep the number.
+- «de Washington» for the US state: «del estado de Washington».
+- A character whose gender the book leaves open: build the sentences with no gendered words.
+- «con dibujos de X» inside an author list: put that author last.
+
+### elrincondellibro, G.106
+- «Allí» right after a sentence that mentions «en casa» points back home: name the place («En París»).
+- «entre ellos» after «a [grupo A] … para [grupo B]» attaches to the nearer group: rebuild the sentence.
+- A list «(A y B, y C)» copied into «(A y B, C y D)» breaks the series: one «y», before the last item.
+
+### elrincondellibro, G.108
+- «Ese caso» when the paragraph has named two cases («no lleva ese caso… investiga la muerte de…»): name the case you mean («La pista del petrolero»).
+- A plural verb with no plural subject named («la Tierra será destruida salvo que encuentren…» after one boy and one alien): add the subject («salvo que los dos encuentren»).
+- «cree en X, hasta que descubre» for a belief that ended before the story: put the belief in the past («creía en X hasta que, en…, descubrió»).
+
+### elrincondellibro, G.109
+- «linterna» for the English «lantern» of photos: in Spain it reads as a torch; use the Spanish edition's word («proyector»).
+- «X destacó que parte de un episodio real»: the verb takes the critic as subject; name the book («que la novela parte de…»).
+- «convirtió… en esculturas, sin vida» and its fix «…, acabando con toda la vida»: the comma floats and the gerund trails; write «en esculturas donde no quedó nada vivo».
+- «un físico al que secuestran y lleva a un mundo…»: two verbs, two subjects; rebuild («que, tras un secuestro, aparece en…»).
+- «preparar a la humanidad para una invasión» after «un plan para…»: «para… para»; use «ante».
+
+### elrincondellibro, G.110
+- «callar sobre lo que no se puede hablar»: «hablar de» needs its preposition; «sobre aquello de lo que no se puede hablar».
+- «una segunda columna» for a spine reads as a column; say «columna vertebral».
+- «X destacó su equilibrio…» right after a sentence whose subject is the author: «su» goes to the author; name the book («que la novela se mueve entre…»).
+- «Carl Kimlinger lo vio como un monstruo…» with the volume as «lo»: the book becomes the monster; compare it with the genre instead («lo comparó con el cine de monstruos»).
+
+### elrincondellibro, G.111
+- «se salta todas las normas, como la de hacer sus cosas en la calle»: the example reads as the rule he breaks; name the rule as a prohibition («hasta la de no hacer sus necesidades en casa»).
+- «Pellegrina, la abuela de Abilene, que fue quien lo encargó»: «que» can attach to the nearer name; fold the relative into the apposition («Pellegrina, la abuela que lo encargó»).
+- «su vida se cruza con la de él y con la de su ahijada» after two males: «él» and «su» fit either; name them («la del juguetero y la de la ahijada de este»).
+- «propone el arte, ante todo la música, la compasión…»: an «ante todo» aside inside a list reads as an item; put the item with the aside last.
+- «cuatro historietas contra un gato»: stories don't fight; give the verb to the hero («en cuatro historietas se enfrenta a…»).
+- «en uno de los peores inviernos» cut for length: the superlative needs its frame («que se recuerdan»).
+
+### elrincondellibro, G.112
+- «y desde que murió el uniforme y las habitaciones… son su refugio»: garden path, «murió el uniforme»; give the clause its subject and commas («y, desde que ella murió, el uniforme…»).
+- «Melissa, la mujer de Hig, murió… Hace tres años oyó por la radio»: a dropped subject after a sentence about someone else picks the wrong person; name him again («Hace tres años, Hig oyó…»).
+- «… y lo encuentra muerto. Su forma de comportarse hace sospechar»: «su» right after the victim reads as his; name the suspect («La actitud de Molly…»).
+- «Jennifer Saint… Publishers Weekly la llamó una revisión feminista»: «la» grabs the nearest feminine noun (the author); name the object («llamó a la novela…»).
+- «con el viaje que hace después, con un grupo…, hacia…, guiados por…»: stacked comma clauses with a far-off participle; recast as one clause with a relative («junto a un grupo al que guía…»).
+- «ha visto a un hombre… que nadie más vio»: perfect and preterite clash in one sentence; keep one tense.
+
+### elrincondellibro, G.113
+- «hereda el nombre de su hermano mayor cuando los daneses lo matan»: «lo» can be the hero or the brother; name the victim («matan a este»).
+- «un chaval que sabe a qué se dedicaba»: the dropped subject of «dedicaba» can be the boy; name the one it means («que se ha enterado de que Cal era policía»).
+- «Kirkus le reprochó a [autora] que se pareciera demasiado a…»: the subject of «se pareciera» falls on the author; name the book («que esta novela se pareciera…»).
+- «Con ella, X ganó el Booker» after «la historia»/«la nota»: «ella» grabs the nearest feminine noun; say «con esta novela».
+- «Abre la trilogía…; PW lo llamó thriller» and «Es el primer caso de la serie…; Kirkus la situó»: the pronoun lands on the series; name the novel.
+- «un policía retirado en un pueblo irlandés al que un chaval le pide…»: «al que» attaches to the village; recast («que se retira a un pueblo… y a quien un chaval pide…»).
+- «cuenta su vida: sobrevivió…, decidió ir a Esparta. Allí conoce…»: a told past slipping back to the present; keep the tale in the past.
+
+### elrincondellibro, G.114
+- «lo que surge entre los dos amenaza su matrimonio»: after «los dos», «su» reads as a shared marriage; name the owner («el matrimonio de Billy»).
+- «Kirkus vio…; PW alabó su prosa» / «PW echó en falta pruebas para su idea»: «su» lands on the outlet; name the book or the author («la prosa de la novela», «la idea de la autora»).
+- «un sirio, profesor universitario, convencido del panarabismo, que…»: stacked appositions float; fold them into one noun phrase («un profesor universitario sirio convencido del panarabismo»).
+- «Siria, que no se parece al país que él recordaba»: «él» far from its antecedent; name him («el padre»).
+- «Sus ejemplos van de X a Y, Z y W»: a «de… a» range broken by extra items; list them plainly («Entre sus ejemplos están X, Y, Z y W»).
+- Two «una defensa de…» items in one intro list: echo; vary the noun («un alegato a favor de…»).
+- Inserting an item before the last one by replacing «y un…» with «, un…» left «Exteriores , un pintor»: check the joint for a space before the comma (taxonomy.test.ts catches it).
+- **A list whose last item already has "and"** ("Chased silver and Ebony and gold", «Plata cincelada y Ébano y oro») → reads as three items or a typo; put the names in parentheses separated by commas. (remembart 2026-12)
