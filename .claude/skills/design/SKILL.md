@@ -26,7 +26,13 @@ This skill does not teach taste. Two installed skills already do:
 - **taste-skill** (`design-taste-frontend`): brief inference, the three dials, the
   redesign protocol (audit before touching), the AI-tells list and its pre-flight check.
 
-Load both and follow them for the visual work. This skill adds what they cannot know:
+Load both and follow them for the visual work. Their AI-tell lists are long and the author
+checks them on their own work, which is how the GlowhouseTV page and the 2026-12
+digital-multiverse directions shipped looking generated. So this skill adds two steps they
+lack: **references before tokens** (§2) and **an AI-tells check on the screenshots by someone
+who didn't make them** (§6, list in `references/ai-tells.md`).
+
+This skill also adds what they cannot know:
 what each of our projects is, where it runs, and the floors every page must meet. When
 they disagree with this file on a number (performance, sizes), this file wins, because
 these numbers come from our own sites and hosting.
@@ -77,6 +83,23 @@ kind of rework.
 
 Follow frontend-design's two passes (token plan → check against the brief → code) and
 taste-skill's redesign protocol when the page already exists. Add to the plan:
+
+- **Name the rut first.** Write one line with what this category's sites usually look like
+  (fireplace apps: dark, orange glow, cosy serif) and one with its predictable opposite.
+  Both are out.
+- **References before tokens.** Before choosing a colour or font, collect three to five
+  things people made in the subject's own world, **not other websites in the same market**:
+  for a fireplace app, a 1970s TV listing, a stove manual, a hearth catalogue; for an
+  election site, a ballot paper, a newspaper results page; for a studio, a record label's
+  catalogue or a bookshop window. For each, write the one thing you take (a type style, a
+  layout habit, a material, a way of numbering). Show them in the plan. Tokens come from
+  them, not from "dark and premium" or "warm and editorial".
+- **Section list, written down.** List the page's sections with what each shows. If it
+  reads hero → cards → feature grid → CTA → footer (tell S1 in `references/ai-tells.md`),
+  rewrite it from the subject before building. At least one section should only make sense
+  for this project.
+- **When offering directions**, make them differ in structure and references, not only in
+  palette and font. Three skins on one skeleton is one direction.
 
 - **The 5-second line:** the sentence from "What it is" in the intent file, and where on
   the first screen (1280×800 and 390×844) it is readable together with a real image of
@@ -172,12 +195,16 @@ Run it on the local build or a preview URL; use design-review's capture recipe
 - [ ] No text < 12 px, no target < 44 px, reduced motion honoured, page readable with JS off.
 - [ ] `a11y` script clean (or each remaining item explained) on every template and form.
 - [ ] Every CTA from the intent file reachable on every page type it lists.
-- [ ] Copy: nothing from "What we must not say"; taste-skill's pre-flight and AI-tells pass.
+- [ ] Copy: nothing from "What we must not say"; taste-skill's pre-flight passes.
+- [ ] **AI-tells check** as `references/ai-tells.md` says: the screenshots and that file go
+      to a fresh subagent with no brief and no plan; every hit fixed or kept with a reason,
+      then re-shot once. Its verdict ("person or model?") goes in the hand-over verbatim.
 - [ ] `lang`, `hreflang`, switcher, no stray English.
 - [ ] Changes are in the source templates; generated files rebuilt, not hand-edited.
 - [ ] `git status` shows only intended files; nothing committed or deployed without OK.
 
-Hand over with: what changed and why (tied to the intent file), the before/after
-screenshots (absolute paths), the Lighthouse numbers, and anything left out.
+Hand over with: what changed and why (tied to the intent file), the references used, the
+before/after screenshots (absolute paths), the AI-tells verdict, the Lighthouse numbers, and
+anything left out.
 
 Sources behind these numbers and what we took from each: `references/sources.md`.
