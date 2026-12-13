@@ -30,3 +30,14 @@ TBT was not reproducible across runs, so the budget rests on weight, not on TBT.
 | [anthropics/knowledge-work-plugins `design/accessibility-review`](https://github.com/anthropics/knowledge-work-plugins) (Apache-2.0) | Checklist only, WCAG 2.1, lists 2.5.5 (44 px) as AA when it is AAA. Not used |
 | [AccessLint/skills](https://github.com/AccessLint/skills) (no licence declared, 120★) | Live-DOM audit idea is right; can't be copied without a licence. Not used |
 | [axe-core](https://github.com/dequelabs/axe-core) (MPL-2.0) | Run as a tool, not copied: `a11y.mjs` injects the copy bundled with Lighthouse |
+
+## AI tells, re-checked 2026-12-13 (`references/ai-tells.md`)
+
+| Source (licence) | What we took | Left out |
+|---|---|---|
+| [Impeccable](https://github.com/pbakaus/impeccable) (Apache-2.0), skill-v4.13 | Second-wave tells: cream + italic serif, eyebrows, icon tiles, glow/grid/grain, flat type ratio, aphoristic cadence; "name the rut and its opposite" | Its detector (`impeccable detect`) and edit hook: not yet tried on our sites |
+| [taste-skill](https://github.com/Leonxlnx/taste-skill) (MIT) 2.5.x `references/copy-tells.md` | Invented specifics, virtue words, stat strip, "X. Y." headings; the idea that each ban breeds the next default | The 2.5 kit (dealt palettes, gate script): it brings its own page system. Our vendored copy is still ce26fc2 (2026-09) |
+| [pixelslop `ai-slop-patterns.md`](https://cdn.jsdelivr.net/npm/pixelslop@0.3.8/dist/skill/resources/ai-slop-patterns.md) 0.3.8 (no licence: paraphrase only) | Tells you can measure: centred ratio, equal card grids, everything-primary buttons | Its scoring bands |
+| [capitalandcompute.net, "Fix AI slop design"](https://capitalandcompute.net/blog/fix-ai-slop-design/) (2026-09, all rights reserved: paraphrase only) | A ban list can't pick a direction; references must | — |
+| Our own sites, 2026-12 | Landing skeleton, label + sentence grid, half-coloured H1, misaligned edges | — |
+

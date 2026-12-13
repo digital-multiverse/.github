@@ -7,11 +7,11 @@ description: >
   elrincondellibro.com…). Reviewer only, never edits: opens the real pages at
   1280/390/900 px, measures real performance (PageSpeed or local Lighthouse, isolating the
   cause), checks with curl, and judges clarity, CTAs, copy and languages, accessibility and
-  trust against the project's docs/design-intent.md. Output is a prioritised S/M/L report
+  trust against the project's docs/design-intent.md, plus whether it looks AI-generated. Output is a prioritised S/M/L report
   with every claim tagged observed/heuristic/document. Use it whenever the user asks how a
   published site is doing, even casually. Triggers: "revisa la web", "revisión de diseño",
   "auditoría web", "pase de diseño", "¿se entiende la web?", "qué falla en la portada",
-  "mira cómo se ve en móvil", "PageSpeed", "Lighthouse", "design review", "review the
+  "mira cómo se ve en móvil", "¿parece hecha por IA?", "parece IA", "PageSpeed", "Lighthouse", "design review", "review the
   website", "UX review", "site audit", "is the homepage clear?". To build or change the
   design, use design instead.
 ---
@@ -73,7 +73,7 @@ scratchpad from the repo and the live site, mark every inferred fact "(assumed)"
 questions at its end, and tag findings that rest on an assumption ("H, assumed"). The
 draft goes into the repo only after the user answers.
 
-## 2. The six lenses
+## 2. The seven lenses
 
 1. **5-second test.** From the first screen alone at 1280×800 and 390×844: can you say
    what it is, what the visitor does there, and what it costs? Is there a real image of
@@ -111,6 +111,12 @@ draft goes into the repo only after the user answers.
    guarantees of results, no testimonials or urgency, health data kept out of
    third-party channels without warning (see `vendor/README.md` in `.github`). Tag as (H),
    "not legal advice".
+7. **Does it look generated?** Go through `~/.claude/skills/design/references/ai-tells.md`
+   on the screenshots (structure first: S1–S5), in detect mode: name each tell, where it is
+   (section, width) and the fix in a few words. No score, no guess about who made it. For a
+   reading that isn't anchored on yours, hand the screenshots and that file alone to a fresh
+   subagent and report its hits next to yours. Tag as (H). A tell the intent file asks for
+   on purpose is not a finding.
 
 ## 3. Method (all (O) evidence comes from here)
 
