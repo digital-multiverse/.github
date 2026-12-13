@@ -15,6 +15,16 @@ description: >
   "design", "redesign", "new landing page", "rework the hero", "build the homepage",
   "make this page look better". For reviewing a live site without touching it, use
   design-review instead.
+hooks:
+  PreToolUse:
+    - hooks:
+        - type: command
+          command: 'bash "$HOME/.claude/skills/design/scripts/ai-tells-gate.sh" start'
+          once: true
+  Stop:
+    - hooks:
+        - type: command
+          command: 'bash "$HOME/.claude/skills/design/scripts/ai-tells-gate.sh"'
 ---
 
 # Design (digital-multiverse layer)
@@ -199,6 +209,10 @@ Run it on the local build or a preview URL; use design-review's capture recipe
 - [ ] **AI-tells check** as `references/ai-tells.md` says: the screenshots and that file go
       to a fresh subagent with no brief and no plan; every hit fixed or kept with a reason,
       then re-shot once. Its verdict ("person or model?") goes in the hand-over verbatim.
+      **Enforced:** while this skill is loaded, a Stop hook (`scripts/ai-tells-gate.sh`)
+      won't let the turn end if page files changed after the last verdict; it says where to
+      write the verdict, or a `Waived: <reason>` line when you stop to ask or only planned.
+      It gives up after 3 blocks per session; then say the check is not done.
 - [ ] `lang`, `hreflang`, switcher, no stray English.
 - [ ] Changes are in the source templates; generated files rebuilt, not hand-edited.
 - [ ] `git status` shows only intended files; nothing committed or deployed without OK.
